@@ -1,0 +1,17 @@
+[
+ {"question": "How are two rankings merged without tuning score scales?", "source": "rag.md"},
+ {"question": "What values of k1 and b does keyword scoring use?", "source": "rag.md"},
+ {"question": "How can I get semantic embeddings from a local model?", "source": "rag.md"},
+ {"question": "What stops the agent from looping forever?", "source": "agent-loop.md"},
+ {"question": "What happens when the conversation gets too long for the context window?", "source": "agent-loop.md"},
+ {"question": "Which tools require the user to say yes before running?", "source": "agent-loop.md"},
+ {"question": "How is the injection detector trained?", "source": "guardrails.md"},
+ {"question": "How is a malicious sentence hidden in a long document detected?", "source": "guardrails.md"},
+ {"question": "What does the agent do with suspicious file contents?", "source": "guardrails.md"},
+ {"question": "How do I compare two models on the benchmark?", "source": "evals.md"},
+ {"question": "How are open-ended answers like summaries graded?", "source": "evals.md"},
+ {"question": "Where are preferences stored between sessions?", "source": "memory-and-tracing.md"},
+ {"question": "How do I see how many tokens a run used?", "source": "memory-and-tracing.md"},
+ {"question": "How do I expose the file tools to Claude Desktop?", "source": "mcp.md"},
+ {"question": "What wire format does the tool protocol use?", "source": "mcp.md"}
+]

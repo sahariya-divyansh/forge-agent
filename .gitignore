@@ -1,0 +1,6 @@
+__pycache__/
+*.egg-info/
+.forge/
+.venv/
+.pytest_cache/
+results/
